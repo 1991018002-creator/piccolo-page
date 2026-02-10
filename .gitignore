@@ -1,0 +1,16 @@
+# 忽略临时文件
+*.tmp
+*.temp
+*.log
+# 忽略Python文件
+*.pyc
+__pycache__/
+# 忽略Excel文件
+*.xlsx
+*.xls
+# 忽略字体文件
+*.otf
+*.ttf
+# 忽略操作系统文件
+.DS_Store
+Thumbs.db
